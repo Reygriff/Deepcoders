@@ -1,0 +1,9 @@
+node_modules/
+dist/
+*.log
+.env
+Inspiration/
+build_output/
+release/
+release_v2/
+final/deepcoders_1.0.6.exe
